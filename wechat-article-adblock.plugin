@@ -1,0 +1,11 @@
+#!name=微信公众号文章广告 CSS 隐藏
+#!desc=绕过文章和快速模板缓存，首次打开即隐藏 ad_container 广告。
+#!author=Muse
+#!homepage=https://github.com/myself2-code/loon-plugins
+
+[Script]
+微信文章去广告请求 = type=http-request, pattern=^https?://(?:mp\.weixin\.qq\.com/s(?:\?|$)|res\.wx\.qq\.com/mmbizappmsg/fastreadtemplate(?:\?|$)), script-path=https://raw.githubusercontent.com/myself2-code/loon-plugins/main/wechat-article-adblock.js
+微信文章广告 CSS 隐藏 = type=http-response, pattern=^https?://(?:mp\.weixin\.qq\.com/s(?:\?|$)|res\.wx\.qq\.com/mmbizappmsg/fastreadtemplate(?:\?|$)), script-path=https://raw.githubusercontent.com/myself2-code/loon-plugins/main/wechat-article-adblock.js, requires-body=true, max-size=0
+
+[MITM]
+hostname = %APPEND% mp.weixin.qq.com, res.wx.qq.com
