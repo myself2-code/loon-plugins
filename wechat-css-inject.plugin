@@ -1,0 +1,9 @@
+#!name=微信公众号广告 CSS 隐藏（Mac）
+#!desc=改写文章模板 JS，注入 CSS 隐藏广告容器
+#!author=Muse
+
+[Script]
+微信文章模板注入 = type=http-response, pattern=^https?://res\.wx\.qq\.com/mmbizappmsg/.*appmsg.*\.js, script-path=https://raw.githubusercontent.com/myself2-code/loon-plugins/main/wechat-css-inject.js, requires-body=true, max-size=0
+
+[MITM]
+hostname = %APPEND% res.wx.qq.com, mp.weixin.qq.com
