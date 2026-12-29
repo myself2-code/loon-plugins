@@ -1,0 +1,15 @@
+#!name = 微信公众号去广告（经典语法 Mac）
+#!desc = 经典 Rewrite 语法拦公众号广告接口，兼容 Mac Loon 0.6
+#!author = Muse
+#!date = 2026-12-30
+
+[Rule]
+AND,((DOMAIN,mp.weixin.qq.com),(PROTOCOL,QUIC)),REJECT
+DOMAIN-SUFFIX,wxs.qq.com,REJECT
+
+[Rewrite]
+^https:\/\/mp\.weixin\.qq\.com\/mp\/(?:getappmsgad|getbizbanner|cps_product_info|masonryfeed|relatedarticle|relatedsearchword|ad_|advertisement) reject-dict
+^https:\/\/mp\.weixin\.qq\.com\/mp\/wapad\/(?:getaddata|reportaddata) reject-dict
+
+[Mitm]
+hostname = mp.weixin.qq.com
