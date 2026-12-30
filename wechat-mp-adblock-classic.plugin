@@ -6,6 +6,11 @@
 [Rule]
 AND,((DOMAIN,mp.weixin.qq.com),(PROTOCOL,QUIC)),REJECT
 DOMAIN-SUFFIX,wxs.qq.com,REJECT
+DOMAIN,news.ssp.qq.com,REJECT
+DOMAIN,mtteve.beacon.qq.com,REJECT
+DOMAIN,us.l.qq.com,REJECT
+DOMAIN-SUFFIX,gdt.qq.com,REJECT
+DOMAIN-SUFFIX,e.qq.com,REJECT
 
 [Rewrite]
 ^https:\/\/mp\.weixin\.qq\.com\/mp\/(?:getappmsgad|getbizbanner|cps_product_info|masonryfeed|relatedarticle|relatedsearchword|ad_|advertisement) reject-dict
