@@ -1,0 +1,7 @@
+#!name=GitHub MITM 排除
+#!desc=排除全部广告拦截合集对 GitHub 的 MITM 解密，修复 a-Shell/BariStore 访问 GitHub 的 TLS 错误
+#!author=myself2-code
+#!homepage=https://github.com/myself2-code/loon-plugins
+
+[MITM]
+hostname = -github.com, -api.github.com, -raw.githubusercontent.com, -gist.githubusercontent.com
