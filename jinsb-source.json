@@ -1,0 +1,33 @@
+{
+  "name": "jinsb 更新源",
+  "identifier": "com.myself2.jinsb-source",
+  "sourceURL": "https://raw.githubusercontent.com/myself2-code/loon-plugins/main/jinsb-source.json",
+  "apps": [
+    {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "subtitle": "iOS 27 SpringBoard 注入工具",
+      "localizedDescription": "jinsb: NetHUD 网速、2nd 日期、MilkyWay 悬浮窗等 SpringBoard tweak 注入工具。不要装进 LiveContainer，需保留 arm64e 直接签名安装。更新来自 github.com/34306/jinsb releases。",
+      "iconURL": "https://github.com/34306.png",
+      "tintColor": "#000000",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2027-01-01",
+          "localizedDescription": "Large sources work (64 MB), search across sources, background icon loading.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+          "size": 4102203,
+          "sha256": "b9745340e27287ef60cd2ee33fe0049e6d7ce77d8aedac6798bd087a0dce7824",
+          "minOSVersion": "27.0"
+        }
+      ],
+      "version": "2.6.0",
+      "versionDate": "2027-01-01",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+      "size": 4102203
+    }
+  ],
+  "news": []
+}
